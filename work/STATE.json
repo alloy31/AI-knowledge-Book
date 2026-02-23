@@ -1,0 +1,27 @@
+{
+  "goal": "Write version 1 of the AI-knowledge-Book",
+  "definition_of_done": [
+    "All planned chapters exist as markdown files",
+    "Each chapter follows the standard template",
+    "All external images include license and attribution",
+    "Cross-references and glossary are present"
+  ],
+  "current_focus": "Completed v1 draft",
+  "completed": [
+    "Part A chapters 1-5",
+    "Part B chapters 6-11",
+    "Part C chapters 12-15",
+    "Part D chapters 16-19",
+    "Part E chapters 20-22",
+    "Part F chapters 23-24",
+    "Appendix A (glossary)",
+    "Appendix B (math primer)",
+    "Appendix C (reading map)",
+    "External image credits file",
+    "External images downloaded (ANN, conv layer)",
+    "README updated with full TOC"
+  ],
+  "in_progress": [],
+  "next_up": [],
+  "blocked": []
+}

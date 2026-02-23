@@ -1,0 +1,414 @@
+Title: Build software better, together
+
+URL Source: https://github.com/search?q=codex+cli+exec
+
+Markdown Content:
+Repository search results · GitHub
+===============
+
+[Skip to content](https://github.com/search?q=codex+cli+exec#start-of-content)
+Navigation Menu
+---------------
+
+Toggle navigation
+
+[](https://github.com/)
+
+[Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec)
+
+Appearance settings
+
+*   
+Platform
+
+    *   
+AI CODE CREATION
+        *   [GitHub Copilot Write better code with AI](https://github.com/features/copilot)
+        *   [GitHub Spark Build and deploy intelligent apps](https://github.com/features/spark)
+        *   [GitHub Models Manage and compare prompts](https://github.com/features/models)
+        *   [MCP Registry New Integrate external tools](https://github.com/mcp)
+
+    *   
+DEVELOPER WORKFLOWS
+        *   [Actions Automate any workflow](https://github.com/features/actions)
+        *   [Codespaces Instant dev environments](https://github.com/features/codespaces)
+        *   [Issues Plan and track work](https://github.com/features/issues)
+        *   [Code Review Manage code changes](https://github.com/features/code-review)
+
+    *   
+APPLICATION SECURITY
+        *   [GitHub Advanced Security Find and fix vulnerabilities](https://github.com/security/advanced-security)
+        *   [Code security Secure your code as you build](https://github.com/security/advanced-security/code-security)
+        *   [Secret protection Stop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+
+    *   
+EXPLORE
+        *   [Why GitHub](https://github.com/why-github)
+        *   [Documentation](https://docs.github.com/)
+        *   [Blog](https://github.blog/)
+        *   [Changelog](https://github.blog/changelog)
+        *   [Marketplace](https://github.com/marketplace)
+
+[View all features](https://github.com/features)
+
+*   
+Solutions
+
+    *   
+BY COMPANY SIZE
+        *   [Enterprises](https://github.com/enterprise)
+        *   [Small and medium teams](https://github.com/team)
+        *   [Startups](https://github.com/enterprise/startups)
+        *   [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+    *   
+BY USE CASE
+        *   [App Modernization](https://github.com/solutions/use-case/app-modernization)
+        *   [DevSecOps](https://github.com/solutions/use-case/devsecops)
+        *   [DevOps](https://github.com/solutions/use-case/devops)
+        *   [CI/CD](https://github.com/solutions/use-case/ci-cd)
+        *   [View all use cases](https://github.com/solutions/use-case)
+
+    *   
+BY INDUSTRY
+        *   [Healthcare](https://github.com/solutions/industry/healthcare)
+        *   [Financial services](https://github.com/solutions/industry/financial-services)
+        *   [Manufacturing](https://github.com/solutions/industry/manufacturing)
+        *   [Government](https://github.com/solutions/industry/government)
+        *   [View all industries](https://github.com/solutions/industry)
+
+[View all solutions](https://github.com/solutions)
+
+*   
+Resources
+
+    *   
+EXPLORE BY TOPIC
+        *   [AI](https://github.com/resources/articles?topic=ai)
+        *   [Software Development](https://github.com/resources/articles?topic=software-development)
+        *   [DevOps](https://github.com/resources/articles?topic=devops)
+        *   [Security](https://github.com/resources/articles?topic=security)
+        *   [View all topics](https://github.com/resources/articles)
+
+    *   
+EXPLORE BY TYPE
+        *   [Customer stories](https://github.com/customer-stories)
+        *   [Events & webinars](https://github.com/resources/events)
+        *   [Ebooks & reports](https://github.com/resources/whitepapers)
+        *   [Business insights](https://github.com/solutions/executive-insights)
+        *   [GitHub Skills](https://skills.github.com/)
+
+    *   
+SUPPORT & SERVICES
+        *   [Documentation](https://docs.github.com/)
+        *   [Customer support](https://support.github.com/)
+        *   [Community forum](https://github.com/orgs/community/discussions)
+        *   [Trust center](https://github.com/trust-center)
+        *   [Partners](https://github.com/partners)
+
+*   
+Open Source
+
+    *   
+COMMUNITY
+        *   [GitHub Sponsors Fund open source developers](https://github.com/sponsors)
+
+    *   
+PROGRAMS
+        *   [Security Lab](https://securitylab.github.com/)
+        *   [Maintainer Community](https://maintainers.github.com/)
+        *   [Accelerator](https://github.com/accelerator)
+        *   [Archive Program](https://archiveprogram.github.com/)
+
+    *   
+REPOSITORIES
+        *   [Topics](https://github.com/topics)
+        *   [Trending](https://github.com/trending)
+        *   [Collections](https://github.com/collections)
+
+*   
+Enterprise
+
+    *   
+ENTERPRISE SOLUTIONS
+        *   [Enterprise platform AI-powered developer platform](https://github.com/enterprise)
+
+    *   
+AVAILABLE ADD-ONS
+        *   [GitHub Advanced Security Enterprise-grade security features](https://github.com/security/advanced-security)
+        *   [Copilot for Business Enterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+        *   [Premium Support Enterprise-grade 24/7 support](https://github.com/premium-support)
+
+*   [Pricing](https://github.com/pricing)
+
+Search or jump to...
+
+Search code, repositories, users, issues, pull requests...
+==========================================================
+
+ Search  
+
+Clear
+
+[Search syntax tips](https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax)
+
+Provide feedback
+================
+
+We read every piece of feedback, and take your input very seriously.
+
+- [x] Include my email address so I can be contacted 
+
+ Cancel  Submit feedback 
+
+Saved searches
+==============
+
+Use saved searches to filter your results more quickly
+------------------------------------------------------
+
+Name 
+
+Query 
+
+To see all available qualifiers, see our [documentation](https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax).
+
+ Cancel  Create saved search 
+
+[Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec)
+
+[Sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2Fsearch&source=header)
+
+Appearance settings
+
+Resetting focus
+
+You signed in with another tab or window. [Reload](https://github.com/search?q=codex+cli+exec) to refresh your session.You signed out in another tab or window. [Reload](https://github.com/search?q=codex+cli+exec) to refresh your session.You switched accounts on another tab or window. [Reload](https://github.com/search?q=codex+cli+exec) to refresh your session.Dismiss alert
+
+{{ message }}
+
+repositories Search Results · codex cli exec
+============================================
+
+Filter by
+---------
+
+*       *   [Code...(...)results](https://github.com/search?q=codex+cli+exec&type=code)
+    *   [Repositories 12(12)results](https://github.com/search?q=codex+cli+exec&type=repositories)
+    *   [Issues 1k(1k)results](https://github.com/search?q=codex+cli+exec&type=issues)
+    *   [Pull requests 8k(8k)results](https://github.com/search?q=codex+cli+exec&type=pullrequests)
+    *   [Discussions 72(72)results](https://github.com/search?q=codex+cli+exec&type=discussions)
+    *   [Users 0(0)results](https://github.com/search?q=codex+cli+exec&type=users)
+    *   More
+
+*   ### Languages 
+    *   [Shell](https://github.com/search?q=codex+cli+exec+language%3AShell&type=repositories)
+    *   [JavaScript](https://github.com/search?q=codex+cli+exec+language%3AJavaScript&type=repositories)
+    *   [TypeScript](https://github.com/search?q=codex+cli+exec+language%3ATypeScript&type=repositories)
+    *   [C#](https://github.com/search?q=codex+cli+exec+language%3AC%23&type=repositories)
+    *   [Python](https://github.com/search?q=codex+cli+exec+language%3APython&type=repositories)
+    *   [Rust](https://github.com/search?q=codex+cli+exec+language%3ARust&type=repositories)
+    *   More languages... 
+
+*   ### Advanced 
+    *   Owner  
+    *   Size  
+    *   Number of followers  
+    *   Number of forks  
+    *   Number of stars  
+    *   Date created  
+    *   Date pushed  
+    *   Topic  
+    *   License  
+    *   Archived  
+    *   [Public](https://github.com/search?q=codex+cli+exec+is%3Apublic&type=repositories)
+    *   [Private](https://github.com/search?q=codex+cli+exec+is%3Aprivate&type=repositories)
+
+*   [Advanced search](https://github.com/search/advanced)
+
+Repositories 12(12)
+
+12 results 
+
+(181 ms)
+12 results
+----------
+
+Sort by:  Best match
+
+Filter
+
+### ![Image 13](https://github.com/leonardsellem.png?size=40)
+
+[leonardsellem/_codex_-subagents-mcp](https://github.com/leonardsellem/codex-subagents-mcp)
+
+Public archive
+
+Claude-style sub-agents (reviewer, debugger, security) for _Codex_ _CLI_ via a tiny MCP server. Each call spins up a clean context in a temp …
+
+*     JavaScript
+·*   [151](https://github.com/leonardsellem/codex-subagents-mcp/stargazers)
+·*   Updated on Dec 29, 2025 
+
+[Star](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec%26type%3Drepositories)
+
+### ![Image 14](https://github.com/mateo-bolanos.png?size=40)
+
+[mateo-bolanos/_codex_-vault](https://github.com/mateo-bolanos/codex-vault)
+
+Obsidian-style AI vault + Node _CLI_ for _Codex_ _exec_ flows (research/plan/test subagents) in any repo.
+
+[javascript](https://github.com/topics/javascript)
+
+[cli](https://github.com/topics/cli)
+
+[typescript](https://github.com/topics/typescript)
+
+[nextjs](https://github.com/topics/nextjs)
+
+[obsidian](https://github.com/topics/obsidian)
+
+*     JavaScript
+·*   [2](https://github.com/mateo-bolanos/codex-vault/stargazers)
+·*   Updated on Dec 10, 2025 
+
+[Star](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec%26type%3Drepositories)
+
+### ![Image 15](https://github.com/alirezasafaeisystems.png?size=40)
+
+[alirezasafaeisystems/_codex_-roadmap-runner](https://github.com/alirezasafaeisystems/codex-roadmap-runner)
+
+_Codex_ _CLI_ roadmap automation kit (ExecPlan + _codex_ _exec_ --json + execpolicy)
+
+*     Shell
+·*   [0](https://github.com/alirezasafaeisystems/codex-roadmap-runner/stargazers)
+·*   Updated 6 days ago 
+
+[Star](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec%26type%3Drepositories)
+
+### ![Image 16](https://github.com/gswangg.png?size=40)
+
+[gswangg/_codex_-_exec_](https://github.com/gswangg/codex-exec)
+
+Claude Code skill for running OpenAI _Codex_ _CLI_ non-interactively
+
+*   [0](https://github.com/gswangg/codex-exec/stargazers)
+·*   Updated 14 days ago 
+
+[Star](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec%26type%3Drepositories)
+
+### ![Image 17](https://github.com/y-a-v-a.png?size=40)
+
+[y-a-v-a/_codex_-executor](https://github.com/y-a-v-a/codex-executor)
+
+Claude Code agent for delegating implementation to OpenAI _Codex_ _CLI_
+
+*     Shell
+·*   [0](https://github.com/y-a-v-a/codex-executor/stargazers)
+·*   Updated 14 days ago 
+
+[Star](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec%26type%3Drepositories)
+
+### ![Image 18](https://github.com/Xopoko.png?size=40)
+
+[Xopoko/_codex_-runner-_cli_](https://github.com/Xopoko/codex-runner-cli)
+
+A Bash wrapper around _codex_ _exec_ for repeatable runs and infinite sessions.
+
+*     Shell
+·*   [0](https://github.com/Xopoko/codex-runner-cli/stargazers)
+·*   Updated on Dec 28, 2025 
+
+[Star](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec%26type%3Drepositories)
+
+[Sponsor](https://github.com/sponsors/Xopoko)
+
+### ![Image 19](https://github.com/semantic-developer.png?size=40)
+
+[semantic-developer/SemanticDeveloper](https://github.com/semantic-developer/SemanticDeveloper)
+
+Cross-platform desktop UI for the _Codex_ _CLI_, built with Avalonia/.NET 8. Runs _Codex_ in app-server mode with real-time streaming, file bro…
+
+*     C#
+·*   [8](https://github.com/semantic-developer/SemanticDeveloper/stargazers)
+·*   Updated on Jan 7 
+
+[Star](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec%26type%3Drepositories)
+
+### ![Image 20](https://github.com/adityaRawat14.png?size=40)
+
+[adityaRawat14/client.cod _Exec_.io](https://github.com/adityaRawat14/client.codExec.io)
+
+Web based code editor || React Execution on the browser || Multiple language Support ( java / cpp / javascript as of now )|| Startup code…
+
+[typescript](https://github.com/topics/typescript)
+
+[redux-toolkit](https://github.com/topics/redux-toolkit)
+
+[shadcn-ui](https://github.com/topics/shadcn-ui)
+
+[nextjs14](https://github.com/topics/nextjs14)
+
+*     TypeScript
+·*   [0](https://github.com/adityaRawat14/client.codExec.io/stargazers)
+·*   Updated on Jan 22, 2025 
+
+[Star](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec%26type%3Drepositories)
+
+### ![Image 21](https://github.com/lueluelue2006.png?size=40)
+
+[lueluelue2006/_codex_-enable-execute-pair-macos](https://github.com/lueluelue2006/codex-enable-execute-pair-macos)
+
+macOS-only patch script to re-enable _Codex_ _CLI_ TUI Execute/Pair modes (tested on 0.94.0)
+
+*     Shell
+·*   [0](https://github.com/lueluelue2006/codex-enable-execute-pair-macos/stargazers)
+·*   Updated 18 days ago 
+
+[Star](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec%26type%3Drepositories)
+
+### ![Image 22](https://github.com/Talieisin.png?size=40)
+
+[Talieisin/_codex_-clean](https://github.com/Talieisin/codex-clean)
+
+A Rust _CLI_ wrapper for _codex_ _exec_ that filters JSON output, showing only session IDs and agent messages
+
+*     Rust
+·*   [0](https://github.com/Talieisin/codex-clean/stargazers)
+·*   Updated 3 days ago 
+
+[Star](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dcodex%2Bcli%2Bexec%26type%3Drepositories)
+
+[Previous](https://github.com/search?q=codex+cli+exec)[1](https://github.com/search?q=codex+cli+exec&type=repositories&p=1)[2](https://github.com/search?q=codex+cli+exec&type=repositories&p=2)[Next](https://github.com/search?q=codex+cli+exec&type=repositories&p=2)
+
+![Image 23: Package icon](https://github.com/images/modules/search/mona-love.png)
+
+Sponsor open source projects you depend on
+------------------------------------------
+
+Contributors are working behind the scenes to make open source better for everyone—give them the help and recognition they deserve.[Explore sponsorable projects](https://github.com/sponsors/explore)
+
+ProTip!
+
+Press the 
+
+/
+
+ key to activate the search input again and adjust your query.
+
+![Image 24: Package icon](https://github.com/images/modules/search/mona-love.png)
+
+Sponsor open source projects you depend on
+------------------------------------------
+
+Contributors are working behind the scenes to make open source better for everyone—give them the help and recognition they deserve.[Explore sponsorable projects](https://github.com/sponsors/explore)
+
+ProTip!
+
+Press the 
+
+/
+
+ key to activate the search input again and adjust your query.
+
+ You can’t perform that action at this time.

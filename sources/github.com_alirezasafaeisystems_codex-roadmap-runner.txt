@@ -1,0 +1,144 @@
+Title: GitHub - alirezasafaeisystems/codex-roadmap-runner: Codex CLI roadmap automation kit (ExecPlan + codex exec --json + execpolicy)
+
+URL Source: https://github.com/alirezasafaeisystems/codex-roadmap-runner
+
+Markdown Content:
+[Skip to content](https://github.com/alirezasafaeisystems/codex-roadmap-runner#start-of-content)
+
+Navigation Menu
+---------------
+
+*   
+    *   
+AI CODE CREATION
+
+        *   [GitHub Copilot Write better code with AI](https://github.com/features/copilot)
+        *   [GitHub Spark Build and deploy intelligent apps](https://github.com/features/spark)
+        *   [GitHub Models Manage and compare prompts](https://github.com/features/models)
+        *   [MCP Registry New Integrate external tools](https://github.com/mcp)
+
+[View all features](https://github.com/features)
+
+*   [Pricing](https://github.com/pricing)
+
+Provide feedback
+----------------
+
+Saved searches
+--------------
+
+Use saved searches to filter your results more quickly
+------------------------------------------------------
+
+[Sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=alirezasafaeisystems%2Fcodex-roadmap-runner)
+
+*   [Notifications](https://github.com/login?return_to=%2Falirezasafaeisystems%2Fcodex-roadmap-runner)You must be signed in to change notification settings
+*   [Fork 0](https://github.com/login?return_to=%2Falirezasafaeisystems%2Fcodex-roadmap-runner)
+*   [Star 0](https://github.com/login?return_to=%2Falirezasafaeisystems%2Fcodex-roadmap-runner)
+
+Folders and files
+-----------------
+
+| Name | Name | Last commit message | Last commit date |
+| --- | --- | --- | --- |
+| Latest commit ------------- [![Image 1: alirezasafaeisystems](https://avatars.githubusercontent.com/u/259837697?v=4&size=40)](https://github.com/alirezasafaeisystems)[alirezasafaeisystems](https://github.com/alirezasafaeisystems/codex-roadmap-runner/commits?author=alirezasafaeisystems) [chore: add codex roadmap runner kit](https://github.com/alirezasafaeisystems/codex-roadmap-runner/commit/1c063e14d19590b5bc892d3bd138918750edc458) Feb 16, 2026 [1c063e1](https://github.com/alirezasafaeisystems/codex-roadmap-runner/commit/1c063e14d19590b5bc892d3bd138918750edc458)·Feb 16, 2026 History ------- [1 Commit](https://github.com/alirezasafaeisystems/codex-roadmap-runner/commits/main/) |
+| [ExecPlan](https://github.com/alirezasafaeisystems/codex-roadmap-runner/tree/main/ExecPlan "ExecPlan") | [ExecPlan](https://github.com/alirezasafaeisystems/codex-roadmap-runner/tree/main/ExecPlan "ExecPlan") | [chore: add codex roadmap runner kit](https://github.com/alirezasafaeisystems/codex-roadmap-runner/commit/1c063e14d19590b5bc892d3bd138918750edc458 "chore: add codex roadmap runner kit") | Feb 16, 2026 |
+| [Rules](https://github.com/alirezasafaeisystems/codex-roadmap-runner/tree/main/Rules "Rules") | [Rules](https://github.com/alirezasafaeisystems/codex-roadmap-runner/tree/main/Rules "Rules") | [chore: add codex roadmap runner kit](https://github.com/alirezasafaeisystems/codex-roadmap-runner/commit/1c063e14d19590b5bc892d3bd138918750edc458 "chore: add codex roadmap runner kit") | Feb 16, 2026 |
+| [examples](https://github.com/alirezasafaeisystems/codex-roadmap-runner/tree/main/examples "examples") | [examples](https://github.com/alirezasafaeisystems/codex-roadmap-runner/tree/main/examples "examples") | [chore: add codex roadmap runner kit](https://github.com/alirezasafaeisystems/codex-roadmap-runner/commit/1c063e14d19590b5bc892d3bd138918750edc458 "chore: add codex roadmap runner kit") | Feb 16, 2026 |
+| [scripts](https://github.com/alirezasafaeisystems/codex-roadmap-runner/tree/main/scripts "scripts") | [scripts](https://github.com/alirezasafaeisystems/codex-roadmap-runner/tree/main/scripts "scripts") | [chore: add codex roadmap runner kit](https://github.com/alirezasafaeisystems/codex-roadmap-runner/commit/1c063e14d19590b5bc892d3bd138918750edc458 "chore: add codex roadmap runner kit") | Feb 16, 2026 |
+| [README.md](https://github.com/alirezasafaeisystems/codex-roadmap-runner/blob/main/README.md "README.md") | [README.md](https://github.com/alirezasafaeisystems/codex-roadmap-runner/blob/main/README.md "README.md") | [chore: add codex roadmap runner kit](https://github.com/alirezasafaeisystems/codex-roadmap-runner/commit/1c063e14d19590b5bc892d3bd138918750edc458 "chore: add codex roadmap runner kit") | Feb 16, 2026 |
+|  |
+
+*   [README](https://github.com/alirezasafaeisystems/codex-roadmap-runner#)
+
+Codex Roadmap Runner
+--------------------
+
+[](https://github.com/alirezasafaeisystems/codex-roadmap-runner#codex-roadmap-runner)
+A lightweight kit to run roadmap execution with `codex exec --json`, ExecPlan input, and execpolicy gate checks.
+
+Structure
+---------
+
+[](https://github.com/alirezasafaeisystems/codex-roadmap-runner#structure)
+*   `ExecPlan/PLANS.md`: roadmap plan source for the run
+*   `Rules/roadmap.execpolicy`: command policy checks via `codex execpolicy check`
+*   `scripts/run-roadmap.sh`: non-interactive runner (AUTO or SEMI)
+*   `scripts/summarize-events.sh`: quick JSONL summary helper
+
+Quick Start
+-----------
+
+[](https://github.com/alirezasafaeisystems/codex-roadmap-runner#quick-start)
+
+cd /home/dev/Project_Me/codex-roadmap-runner
+./scripts/run-roadmap.sh --repo /home/dev/Project_Me/asdev-persiantoolbox --mode semi
+
+Pre-flight
+----------
+
+[](https://github.com/alirezasafaeisystems/codex-roadmap-runner#pre-flight)
+*   `codex --version` should be available in PATH
+*   `jq` should be installed
+*   target path passed with `--repo` must be a Git repo
+*   if using local skills in `.agents/skills`, each `SKILL.md` must include YAML frontmatter
+
+Modes
+-----
+
+[](https://github.com/alirezasafaeisystems/codex-roadmap-runner#modes)
+*   `semi`: uses profile `roadmap-semi` and asks only when secrets/network/deploy are required.
+*   `auto`: uses profile `roadmap-auto` for high-autonomy execution.
+
+Key Flags
+---------
+
+[](https://github.com/alirezasafaeisystems/codex-roadmap-runner#key-flags)
+*   `--max-cycles <n>`: max test->fix loops requested in prompt
+*   `--timeout-seconds <n>`: hard timeout for the run process
+*   `--search`: enables Codex web search tool for this run
+
+Outputs
+-------
+
+[](https://github.com/alirezasafaeisystems/codex-roadmap-runner#outputs)
+Each run writes artifacts under:
+
+*   `<repo>/.codex/roadmap-runs/<timestamp>/events.jsonl`
+*   `<repo>/.codex/roadmap-runs/<timestamp>/stderr.log`
+*   `<repo>/.codex/roadmap-runs/<timestamp>/summary.md`
+
+`summary.md` includes:
+
+*   run status (`success`, `timeout`, `failed`)
+*   process exit code
+*   final agent message (if captured)
+*   last turn usage payload
+
+Exit Codes
+----------
+
+[](https://github.com/alirezasafaeisystems/codex-roadmap-runner#exit-codes)
+*   `0`: completed
+*   `2`: blocked by execpolicy (forbidden command pattern)
+*   `124`: timed out
+*   non-zero: execution failed
+
+Example: AUTO
+-------------
+
+[](https://github.com/alirezasafaeisystems/codex-roadmap-runner#example-auto)
+
+./scripts/run-roadmap.sh \
+  --repo /home/dev/Project_Me/asdev-persiantoolbox \
+  --mode auto \
+  --max-cycles 3 \
+  --timeout-seconds 3600
+
+Example: Summarize Events
+-------------------------
+
+[](https://github.com/alirezasafaeisystems/codex-roadmap-runner#example-summarize-events)
+
+./scripts/summarize-events.sh \
+  /home/dev/Project_Me/asdev-persiantoolbox/.codex/roadmap-runs/<timestamp>/events.jsonl

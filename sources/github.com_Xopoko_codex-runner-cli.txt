@@ -1,0 +1,131 @@
+Title: GitHub - Xopoko/codex-runner-cli: A Bash wrapper around codex exec for repeatable runs and infinite sessions.
+
+URL Source: https://github.com/Xopoko/codex-runner-cli
+
+Markdown Content:
+[Skip to content](https://github.com/Xopoko/codex-runner-cli#start-of-content)
+
+Navigation Menu
+---------------
+
+*   
+    *   
+AI CODE CREATION
+
+        *   [GitHub Copilot Write better code with AI](https://github.com/features/copilot)
+        *   [GitHub Spark Build and deploy intelligent apps](https://github.com/features/spark)
+        *   [GitHub Models Manage and compare prompts](https://github.com/features/models)
+        *   [MCP Registry New Integrate external tools](https://github.com/mcp)
+
+[View all features](https://github.com/features)
+
+*   [Pricing](https://github.com/pricing)
+
+Provide feedback
+----------------
+
+Saved searches
+--------------
+
+Use saved searches to filter your results more quickly
+------------------------------------------------------
+
+[Sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=Xopoko%2Fcodex-runner-cli)
+
+*   [Notifications](https://github.com/login?return_to=%2FXopoko%2Fcodex-runner-cli)You must be signed in to change notification settings
+*   [Fork 0](https://github.com/login?return_to=%2FXopoko%2Fcodex-runner-cli)
+*   [Star 0](https://github.com/login?return_to=%2FXopoko%2Fcodex-runner-cli)
+
+Folders and files
+-----------------
+
+| Name | Name | Last commit message | Last commit date |
+| --- | --- | --- | --- |
+| Latest commit ------------- [![Image 1: Xopoko](https://avatars.githubusercontent.com/u/6337061?v=4&size=40)](https://github.com/Xopoko)[Xopoko](https://github.com/Xopoko/codex-runner-cli/commits?author=Xopoko) [Initial commit](https://github.com/Xopoko/codex-runner-cli/commit/4d7f60985d716561e2d27287a1102b65b7be44f3) Dec 28, 2025 [4d7f609](https://github.com/Xopoko/codex-runner-cli/commit/4d7f60985d716561e2d27287a1102b65b7be44f3)·Dec 28, 2025 History ------- [1 Commit](https://github.com/Xopoko/codex-runner-cli/commits/main/) |
+| [.gitignore](https://github.com/Xopoko/codex-runner-cli/blob/main/.gitignore ".gitignore") | [.gitignore](https://github.com/Xopoko/codex-runner-cli/blob/main/.gitignore ".gitignore") | [Initial commit](https://github.com/Xopoko/codex-runner-cli/commit/4d7f60985d716561e2d27287a1102b65b7be44f3 "Initial commit") | Dec 28, 2025 |
+| [LICENSE](https://github.com/Xopoko/codex-runner-cli/blob/main/LICENSE "LICENSE") | [LICENSE](https://github.com/Xopoko/codex-runner-cli/blob/main/LICENSE "LICENSE") | [Initial commit](https://github.com/Xopoko/codex-runner-cli/commit/4d7f60985d716561e2d27287a1102b65b7be44f3 "Initial commit") | Dec 28, 2025 |
+| [README.md](https://github.com/Xopoko/codex-runner-cli/blob/main/README.md "README.md") | [README.md](https://github.com/Xopoko/codex-runner-cli/blob/main/README.md "README.md") | [Initial commit](https://github.com/Xopoko/codex-runner-cli/commit/4d7f60985d716561e2d27287a1102b65b7be44f3 "Initial commit") | Dec 28, 2025 |
+| [codex-run.sh](https://github.com/Xopoko/codex-runner-cli/blob/main/codex-run.sh "codex-run.sh") | [codex-run.sh](https://github.com/Xopoko/codex-runner-cli/blob/main/codex-run.sh "codex-run.sh") | [Initial commit](https://github.com/Xopoko/codex-runner-cli/commit/4d7f60985d716561e2d27287a1102b65b7be44f3 "Initial commit") | Dec 28, 2025 |
+|  |
+
+*   [README](https://github.com/Xopoko/codex-runner-cli#)
+*   [MIT license](https://github.com/Xopoko/codex-runner-cli#)
+
+Codex Runner CLI
+----------------
+
+[](https://github.com/Xopoko/codex-runner-cli#codex-runner-cli)
+A Bash wrapper around `codex exec` that standardizes flags, supports prompt files, and can run continuous sessions with automatic session rotation.
+
+Why
+---
+
+[](https://github.com/Xopoko/codex-runner-cli#why)
+*   Keep Codex CLI flags consistent across runs.
+*   Accept prompts from stdin, files, or inline arguments.
+*   Run infinite sessions with optional rotation every N runs.
+*   Pass through JSON output and capture session IDs.
+
+Requirements
+------------
+
+[](https://github.com/Xopoko/codex-runner-cli#requirements)
+*   Bash (4+ recommended)
+*   Codex CLI available as `codex`
+*   `script` (optional, enables TTY mode)
+
+Installation
+------------
+
+[](https://github.com/Xopoko/codex-runner-cli#installation)
+*   Copy `codex-run.sh` into your PATH and make it executable.
+
+chmod +x codex-run.sh
+
+Quickstart
+----------
+
+[](https://github.com/Xopoko/codex-runner-cli#quickstart)
+
+./codex-run.sh "Do X"
+./codex-run.sh --file prompt.txt
+echo "Do X" | ./codex-run.sh
+
+Infinite mode
+-------------
+
+[](https://github.com/Xopoko/codex-runner-cli#infinite-mode)
+
+./codex-run.sh --infinite --session-cycles 10 "Refactor this module"
+
+Options
+-------
+
+[](https://github.com/Xopoko/codex-runner-cli#options)
+Run `./codex-run.sh --help` for the full flag list.
+
+Environment variables
+---------------------
+
+[](https://github.com/Xopoko/codex-runner-cli#environment-variables)
+*   `CODEX_SESSION_CYCLES`: default session cycle count for `--infinite` (default: 10).
+*   `CODEX_TTY`: `auto` (default), `true`, or `false` to force TTY mode.
+
+Safety notes
+------------
+
+[](https://github.com/Xopoko/codex-runner-cli#safety-notes)
+*   The script runs Codex with `--dangerously-bypass-approvals-and-sandbox` by default. Consider passing `--sandbox` and `--ask-for-approval` if you want guardrails.
+*   When not inside a git repo, the script adds `--skip-git-repo-check` automatically.
+
+Status
+------
+
+[](https://github.com/Xopoko/codex-runner-cli#status)
+Stable utility for repeatable Codex CLI runs.
+
+License
+-------
+
+[](https://github.com/Xopoko/codex-runner-cli#license)
+MIT

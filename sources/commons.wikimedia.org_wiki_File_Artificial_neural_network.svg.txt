@@ -1,0 +1,206 @@
+Title: File:Artificial neural network.svg - Wikimedia Commons
+
+URL Source: https://commons.wikimedia.org/wiki/File:Artificial_neural_network.svg
+
+Published Time: Wed, 18 Feb 2026 20:59:31 GMT
+
+Markdown Content:
+Captions
+--------
+
+### Captions [Edit](https://commons.wikimedia.org/wiki/File:Artificial_neural_network.svg "Edit captions")
+
+English
+
+Illustration of the topology of a generic Artificial Neural Network (ANN).
+
+Description**English:** An example artificial neural network with a hidden layer
+Date 27 December 2006
+Source Own work
+
+[![Image 1](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Inkscape-ws.svg/40px-Inkscape-ws.svg.png)](https://commons.wikimedia.org/wiki/File:Inkscape-ws.svg)This _W3C-unspecified_[vector image](https://en.wikipedia.org/wiki/Vector_images "w:Vector images") was created with [Inkscape](https://en.wikipedia.org/wiki/Inkscape "w:Inkscape") .
+Author[en:User:Cburnett](https://en.wikipedia.org/wiki/User:Cburnett "en:User:Cburnett")
+Permission
+
+([Reusing this file](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia "Commons:Reusing content outside Wikimedia"))GFDL
+Other versions[[edit](https://commons.wikimedia.org/w/index.php?title=Template:Other_versions/Artificial_neural_network&action=edit)]
+
+*   [![Image 2: English (original)](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Artificial_neural_network.svg/120px-Artificial_neural_network.svg.png)](https://commons.wikimedia.org/wiki/File:Artificial_neural_network.svg "English (original)")
+
+English (original)
+
+*   [![Image 3: Ukrainian](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Artificial_neural_network_uk.svg/120px-Artificial_neural_network_uk.svg.png)](https://commons.wikimedia.org/wiki/File:Artificial_neural_network_uk.svg "Ukrainian")
+
+Ukrainian
+
+*   [![Image 4: Arabic](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%D8%A9.svg/120px-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%D8%A9.svg.png)](https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%D8%A9.svg "Arabic")
+
+Arabic
+
+I, the copyright holder of this work, hereby publish it under the following licenses:
+
+![Image 5: w:en:Creative Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png)
+
+![Image 6: attribution](https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png)![Image 7: share alike](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Cc-sa.svg/40px-Cc-sa.svg.png)This file is licensed under the [Creative Commons](https://en.wikipedia.org/wiki/en:Creative_Commons "w:en:Creative Commons")[Attribution-Share Alike 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/deed.en "creativecommons:by-sa/3.0/deed.en") license.
+
+You are free: 
+*   **to share** – to copy, distribute and transmit the work
+*   **to remix** – to adapt the work
+
+Under the following conditions: 
+*   **attribution** – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+*   **share alike** – If you remix, transform, or build upon the material, you must distribute your contributions under the [same or compatible license](https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses "ccorg:share-your-work/licensing-considerations/compatible-licenses") as the original.
+This licensing tag was added to this file as part of the GFDL [licensing update](https://meta.wikimedia.org/wiki/Licensing_update "meta:Licensing update").
+
+You may select the license of your choice.
+
+File history
+------------
+
+Click on a date/time to view the file as it appeared at that time.
+
+|  | Date/Time | Thumbnail | Dimensions | User | Comment |
+| --- | --- | --- | --- | --- | --- |
+| current | [03:46, 9 February 2025](https://upload.wikimedia.org/wikipedia/commons/e/e4/Artificial_neural_network.svg) | [![Image 8: Thumbnail for version as of 03:46, 9 February 2025](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Artificial_neural_network.svg/120px-Artificial_neural_network.svg.png?20250209034634)](https://upload.wikimedia.org/wikipedia/commons/e/e4/Artificial_neural_network.svg) | 560 × 500 (23 KB) | [GKNishimoto](https://commons.wikimedia.org/w/index.php?title=User:GKNishimoto&action=edit&redlink=1 "User:GKNishimoto (page does not exist)")([talk](https://commons.wikimedia.org/wiki/User_talk:GKNishimoto "User talk:GKNishimoto") | [contribs](https://commons.wikimedia.org/wiki/Special:Contributions/GKNishimoto "Special:Contributions/GKNishimoto")) | File uploaded using svgtranslate tool (https://svgtranslate.toolforge.org/). Added translation for pt-br. |
+|  | [03:45, 16 September 2024](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20250209034633%21Artificial_neural_network.svg) | [![Image 9: Thumbnail for version as of 03:45, 16 September 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/archive/e/e4/20250209034633%21Artificial_neural_network.svg/120px-Artificial_neural_network.svg.png)](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20250209034633%21Artificial_neural_network.svg) | 560 × 500 (22 KB) | [Jeffrey Kim](https://commons.wikimedia.org/w/index.php?title=User:Jeffrey_Kim&action=edit&redlink=1 "User:Jeffrey Kim (page does not exist)")([talk](https://commons.wikimedia.org/wiki/User_talk:Jeffrey_Kim "User talk:Jeffrey Kim") | [contribs](https://commons.wikimedia.org/wiki/Special:Contributions/Jeffrey_Kim "Special:Contributions/Jeffrey Kim")) | File uploaded using svgtranslate tool (https://svgtranslate.toolforge.org/). Added translation for yue. |
+|  | [10:56, 22 February 2011](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20240916034505%21Artificial_neural_network.svg) | [![Image 10: Thumbnail for version as of 10:56, 22 February 2011](https://upload.wikimedia.org/wikipedia/commons/thumb/archive/e/e4/20240916034505%21Artificial_neural_network.svg/120px-Artificial_neural_network.svg.png)](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20240916034505%21Artificial_neural_network.svg) | 560 × 500 (22 KB) | [JokerXtreme](https://commons.wikimedia.org/wiki/User:JokerXtreme "User:JokerXtreme")([talk](https://commons.wikimedia.org/wiki/User_talk:JokerXtreme "User talk:JokerXtreme") | [contribs](https://commons.wikimedia.org/wiki/Special:Contributions/JokerXtreme "Special:Contributions/JokerXtreme")) | Hopefully, this time it will work. |
+|  | [10:53, 22 February 2011](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20110222105600%21Artificial_neural_network.svg) | [![Image 11: Thumbnail for version as of 10:53, 22 February 2011](https://upload.wikimedia.org/wikipedia/commons/thumb/archive/e/e4/20110222105600%21Artificial_neural_network.svg/120px-Artificial_neural_network.svg.png)](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20110222105600%21Artificial_neural_network.svg) | 560 × 500 (20 KB) | [JokerXtreme](https://commons.wikimedia.org/wiki/User:JokerXtreme "User:JokerXtreme")([talk](https://commons.wikimedia.org/wiki/User_talk:JokerXtreme "User talk:JokerXtreme") | [contribs](https://commons.wikimedia.org/wiki/Special:Contributions/JokerXtreme "Special:Contributions/JokerXtreme")) | Fixed "Input" text size. |
+|  | [10:47, 22 February 2011](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20110222105313%21Artificial_neural_network.svg) | [![Image 12: Thumbnail for version as of 10:47, 22 February 2011](https://upload.wikimedia.org/wikipedia/commons/thumb/archive/e/e4/20110222105313%21Artificial_neural_network.svg/120px-Artificial_neural_network.svg.png)](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20110222105313%21Artificial_neural_network.svg) | 560 × 500 (22 KB) | [JokerXtreme](https://commons.wikimedia.org/wiki/User:JokerXtreme "User:JokerXtreme")([talk](https://commons.wikimedia.org/wiki/User_talk:JokerXtreme "User talk:JokerXtreme") | [contribs](https://commons.wikimedia.org/wiki/Special:Contributions/JokerXtreme "Special:Contributions/JokerXtreme")) | Added missing connections between two last layers. |
+|  | [05:43, 27 December 2006](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20110222104743%21Artificial_neural_network.svg) | [![Image 13: Thumbnail for version as of 05:43, 27 December 2006](https://upload.wikimedia.org/wikipedia/commons/thumb/archive/e/e4/20110222104743%21Artificial_neural_network.svg/120px-Artificial_neural_network.svg.png)](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20110222104743%21Artificial_neural_network.svg) | 560 × 500 (19 KB) | [Cburnett](https://commons.wikimedia.org/wiki/User:Cburnett "User:Cburnett")([talk](https://commons.wikimedia.org/wiki/User_talk:Cburnett "User talk:Cburnett") | [contribs](https://commons.wikimedia.org/wiki/Special:Contributions/Cburnett "Special:Contributions/Cburnett")) | Fix arrows |
+|  | [05:42, 27 December 2006](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20061227054341%21Artificial_neural_network.svg) | [![Image 14: Thumbnail for version as of 05:42, 27 December 2006](https://upload.wikimedia.org/wikipedia/commons/thumb/archive/e/e4/20061227054341%21Artificial_neural_network.svg/120px-Artificial_neural_network.svg.png)](https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20061227054341%21Artificial_neural_network.svg) | 560 × 500 (13 KB) | [Cburnett](https://commons.wikimedia.org/wiki/User:Cburnett "User:Cburnett")([talk](https://commons.wikimedia.org/wiki/User_talk:Cburnett "User talk:Cburnett") | [contribs](https://commons.wikimedia.org/wiki/Special:Contributions/Cburnett "Special:Contributions/Cburnett")) | {{Information |Description='''en:''' An example artificial neural network with a hidden layer |Source=Own work with Inkscape |Date=[December 27](https://commons.wikimedia.org/wiki/December_27 "December 27"), [2006](https://commons.wikimedia.org/wiki/2006 "2006") |Author=[en:User:Cburnett](https://en.wikipedia.org/wiki/User:Cburnett "en:User:Cburnett") |Permission=GFDL |other_versions= }} |
+
+You cannot overwrite this file.
+
+File usage on Commons
+---------------------
+
+File usage on other wikis
+-------------------------
+
+The following other wikis use this file:
+
+*   Usage on an.wikipedia.org 
+    *   [Intelichencia artificial](https://an.wikipedia.org/wiki/Intelichencia_artificial)
+
+*   Usage on az.wikipedia.org 
+    *   [Süni neyron şəbəkələr](https://az.wikipedia.org/wiki/S%C3%BCni_neyron_%C5%9F%C9%99b%C9%99k%C9%99l%C9%99r)
+
+*   Usage on bar.wikipedia.org 
+    *   [RankBrain](https://bar.wikipedia.org/wiki/RankBrain)
+
+*   Usage on bn.wikipedia.org 
+    *   [ব্যবহারকারী:Al-mumtahinah/কৃত্রিম বুদ্ধিমত্তা](https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80:Al-mumtahinah/%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AE_%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE)
+    *   [ব্যবহারকারী:Salekin.sami36/খেলাঘর২](https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80:Salekin.sami36/%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%98%E0%A6%B0%E0%A7%A8)
+
+*   Usage on ca.wikipedia.org 
+    *   [Connexionisme](https://ca.wikipedia.org/wiki/Connexionisme)
+
+*   Usage on da.wikipedia.org 
+    *   [Flerlags-perceptron](https://da.wikipedia.org/wiki/Flerlags-perceptron)
+
+*   Usage on en.wikipedia.org 
+    *   [Artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
+    *   [Computer science](https://en.wikipedia.org/wiki/Computer_science)
+    *   [Neural network (machine learning)](https://en.wikipedia.org/wiki/Neural_network_(machine_learning))
+    *   [Connectionism](https://en.wikipedia.org/wiki/Connectionism)
+    *   [User:Cburnett/GFDL images](https://en.wikipedia.org/wiki/User:Cburnett/GFDL_images)
+    *   [User:Paskari/page2](https://en.wikipedia.org/wiki/User:Paskari/page2)
+    *   [User:Rich Farmbrough/temp59](https://en.wikipedia.org/wiki/User:Rich_Farmbrough/temp59)
+    *   [Theories of second-language acquisition](https://en.wikipedia.org/wiki/Theories_of_second-language_acquisition)
+    *   [User:Lms.sworth/sandbox](https://en.wikipedia.org/wiki/User:Lms.sworth/sandbox)
+    *   [User:Mdd/Network diagram](https://en.wikipedia.org/wiki/User:Mdd/Network_diagram)
+    *   [User:Karmwiki/sandbox](https://en.wikipedia.org/wiki/User:Karmwiki/sandbox)
+    *   [User:Infinitehoax](https://en.wikipedia.org/wiki/User:Infinitehoax)
+
+*   Usage on en.wikibooks.org 
+    *   [Artificial Neural Networks/Neural Network Basics](https://en.wikibooks.org/wiki/Artificial_Neural_Networks/Neural_Network_Basics)
+    *   [Artificial Neural Networks/Print Version](https://en.wikibooks.org/wiki/Artificial_Neural_Networks/Print_Version)
+
+*   Usage on en.wikiversity.org 
+    *   [Psycholinguistics/Connectionist Models](https://en.wikiversity.org/wiki/Psycholinguistics/Connectionist_Models)
+    *   [Artificial neural network](https://en.wikiversity.org/wiki/Artificial_neural_network)
+
+*   Usage on eu.wikipedia.org 
+    *   [Neurona-sare artifizial](https://eu.wikipedia.org/wiki/Neurona-sare_artifizial)
+
+*   Usage on fa.wikipedia.org 
+    *   [پیوندگرایی (شناختی)](https://fa.wikipedia.org/wiki/%D9%BE%DB%8C%D9%88%D9%86%D8%AF%DA%AF%D8%B1%D8%A7%DB%8C%DB%8C_(%D8%B4%D9%86%D8%A7%D8%AE%D8%AA%DB%8C))
+
+*   Usage on fr.wikipedia.org 
+    *   [Utilisateur:Psychoslave/prérequis](https://fr.wikipedia.org/wiki/Utilisateur:Psychoslave/pr%C3%A9requis)
+
+*   Usage on he.wikipedia.org 
+    *   [בינה מלאכותית](https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%A0%D7%94_%D7%9E%D7%9C%D7%90%D7%9B%D7%95%D7%AA%D7%99%D7%AA)
+    *   [רשת עצבית מלאכותית](https://he.wikipedia.org/wiki/%D7%A8%D7%A9%D7%AA_%D7%A2%D7%A6%D7%91%D7%99%D7%AA_%D7%9E%D7%9C%D7%90%D7%9B%D7%95%D7%AA%D7%99%D7%AA)
+
+*   Usage on hr.wikipedia.org 
+    *   [Umjetna neuronska mreža](https://hr.wikipedia.org/wiki/Umjetna_neuronska_mre%C5%BEa)
+
+*   Usage on hy.wikipedia.org 
+    *   [Արհեստական բանականություն](https://hy.wikipedia.org/wiki/%D4%B1%D6%80%D5%B0%D5%A5%D5%BD%D5%BF%D5%A1%D5%AF%D5%A1%D5%B6_%D5%A2%D5%A1%D5%B6%D5%A1%D5%AF%D5%A1%D5%B6%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6)
+
+*   Usage on id.wikipedia.org 
+    *   [Jaringan saraf tiruan](https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan)
+
+*   Usage on it.wikipedia.org 
+    *   [Connessionismo](https://it.wikipedia.org/wiki/Connessionismo)
+    *   [Rete neurale artificiale](https://it.wikipedia.org/wiki/Rete_neurale_artificiale)
+
+*   Usage on ka.wikipedia.org 
+    *   [ხელოვნური ინტელექტი](https://ka.wikipedia.org/wiki/%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%95%E1%83%9C%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A2%E1%83%98)
+
+*   Usage on kk.wikipedia.org 
+    *   [Қатысушы:Нұрали Жандосұлы](https://kk.wikipedia.org/wiki/%D2%9A%D0%B0%D1%82%D1%8B%D1%81%D1%83%D1%88%D1%8B:%D0%9D%D2%B1%D1%80%D0%B0%D0%BB%D0%B8_%D0%96%D0%B0%D0%BD%D0%B4%D0%BE%D1%81%D2%B1%D0%BB%D1%8B)
+
+*   Usage on km.wikipedia.org 
+    *   [បញ្ញាសិប្បនិម្មិត](https://km.wikipedia.org/wiki/%E1%9E%94%E1%9E%89%E1%9F%92%E1%9E%89%E1%9E%B6%E1%9E%9F%E1%9E%B7%E1%9E%94%E1%9F%92%E1%9E%94%E1%9E%93%E1%9E%B7%E1%9E%98%E1%9F%92%E1%9E%98%E1%9E%B7%E1%9E%8F)
+
+*   Usage on kn.wikipedia.org 
+    *   [ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ](https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%83%E0%B2%A4%E0%B2%95_%E0%B2%AC%E0%B3%81%E0%B2%A6%E0%B3%8D%E0%B2%A7%E0%B2%BF%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%86)
+
+*   Usage on ko.wikipedia.org 
+    *   [인공 신경망](https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5_%EC%8B%A0%EA%B2%BD%EB%A7%9D)
+
+*   Usage on meta.wikimedia.org 
+    *   [Requests for comment/Knowledge requirements template](https://meta.wikimedia.org/wiki/Requests_for_comment/Knowledge_requirements_template)
+
+*   Usage on ml.wikipedia.org 
+    *   [കൃത്രിമ നാഡീവ്യൂഹം](https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B5%83%E0%B4%A4%E0%B5%8D%E0%B4%B0%E0%B4%BF%E0%B4%AE_%E0%B4%A8%E0%B4%BE%E0%B4%A1%E0%B5%80%E0%B4%B5%E0%B5%8D%E0%B4%AF%E0%B5%82%E0%B4%B9%E0%B4%82)
+
+*   Usage on mn.wikipedia.org 
+    *   [Хиймэл оюун](https://mn.wikipedia.org/wiki/%D0%A5%D0%B8%D0%B9%D0%BC%D1%8D%D0%BB_%D0%BE%D1%8E%D1%83%D0%BD)
+
+*   Usage on no.wikipedia.org 
+    *   [Kunstig nevralt nettverk](https://no.wikipedia.org/wiki/Kunstig_nevralt_nettverk)
+
+*   Usage on pl.wikipedia.org 
+    *   [Informatyka](https://pl.wikipedia.org/wiki/Informatyka)
+    *   [Wikipedysta:Tummomoxie/brudnopis](https://pl.wikipedia.org/wiki/Wikipedysta:Tummomoxie/brudnopis)
+
+*   Usage on pt.wikipedia.org 
+    *   [Rede neural artificial](https://pt.wikipedia.org/wiki/Rede_neural_artificial)
+
+*   Usage on ro.wikipedia.org 
+    *   [Inteligență artificială](https://ro.wikipedia.org/wiki/Inteligen%C8%9B%C4%83_artificial%C4%83)
+
+*   Usage on sr.wikipedia.org 
+    *   [Вештачка интелигенција](https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D1%88%D1%82%D0%B0%D1%87%D0%BA%D0%B0_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%B8%D0%B3%D0%B5%D0%BD%D1%86%D0%B8%D1%98%D0%B0)
+
+*   Usage on sv.wikipedia.org 
+    *   [Nätdiagram](https://sv.wikipedia.org/wiki/N%C3%A4tdiagram)
+    *   [Flerlagerperceptron](https://sv.wikipedia.org/wiki/Flerlagerperceptron)
+
+*   Usage on sw.wikipedia.org 
+    *   [Mtandao wa neva bandia](https://sw.wikipedia.org/wiki/Mtandao_wa_neva_bandia)
+
+View [more global usage](https://commons.wikimedia.org/wiki/Special:GlobalUsage/Artificial_neural_network.svg "Special:GlobalUsage/Artificial neural network.svg") of this file.
+
+Metadata
+--------
+
+This file contains additional information such as Exif metadata which may have been added by the digital camera, scanner, or software program used to create or digitize it. If the file has been modified from its original state, some details such as the timestamp may not fully reflect those of the original file. The timestamp is only as accurate as the clock in the camera, and it may be completely wrong.
+
+| Width | 560 |
+| --- |
+| Height | 500 |
+| [Show extended details](https://commons.wikimedia.org/wiki/File:Artificial_neural_network.svg) |

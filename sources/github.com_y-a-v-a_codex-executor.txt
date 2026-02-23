@@ -1,0 +1,400 @@
+Title: GitHub - y-a-v-a/codex-executor: Claude Code agent for delegating implementation to OpenAI Codex CLI
+
+URL Source: https://github.com/y-a-v-a/codex-executor
+
+Markdown Content:
+GitHub - y-a-v-a/codex-executor: Claude Code agent for delegating implementation to OpenAI Codex CLI
+===============
+
+[Skip to content](https://github.com/y-a-v-a/codex-executor#start-of-content)
+Navigation Menu
+---------------
+
+Toggle navigation
+
+[](https://github.com/)
+
+[Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fy-a-v-a%2Fcodex-executor)
+
+Appearance settings
+
+*   
+Platform
+
+    *   
+AI CODE CREATION
+        *   [GitHub Copilot Write better code with AI](https://github.com/features/copilot)
+        *   [GitHub Spark Build and deploy intelligent apps](https://github.com/features/spark)
+        *   [GitHub Models Manage and compare prompts](https://github.com/features/models)
+        *   [MCP Registry New Integrate external tools](https://github.com/mcp)
+
+    *   
+DEVELOPER WORKFLOWS
+        *   [Actions Automate any workflow](https://github.com/features/actions)
+        *   [Codespaces Instant dev environments](https://github.com/features/codespaces)
+        *   [Issues Plan and track work](https://github.com/features/issues)
+        *   [Code Review Manage code changes](https://github.com/features/code-review)
+
+    *   
+APPLICATION SECURITY
+        *   [GitHub Advanced Security Find and fix vulnerabilities](https://github.com/security/advanced-security)
+        *   [Code security Secure your code as you build](https://github.com/security/advanced-security/code-security)
+        *   [Secret protection Stop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+
+    *   
+EXPLORE
+        *   [Why GitHub](https://github.com/why-github)
+        *   [Documentation](https://docs.github.com/)
+        *   [Blog](https://github.blog/)
+        *   [Changelog](https://github.blog/changelog)
+        *   [Marketplace](https://github.com/marketplace)
+
+[View all features](https://github.com/features)
+
+*   
+Solutions
+
+    *   
+BY COMPANY SIZE
+        *   [Enterprises](https://github.com/enterprise)
+        *   [Small and medium teams](https://github.com/team)
+        *   [Startups](https://github.com/enterprise/startups)
+        *   [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+    *   
+BY USE CASE
+        *   [App Modernization](https://github.com/solutions/use-case/app-modernization)
+        *   [DevSecOps](https://github.com/solutions/use-case/devsecops)
+        *   [DevOps](https://github.com/solutions/use-case/devops)
+        *   [CI/CD](https://github.com/solutions/use-case/ci-cd)
+        *   [View all use cases](https://github.com/solutions/use-case)
+
+    *   
+BY INDUSTRY
+        *   [Healthcare](https://github.com/solutions/industry/healthcare)
+        *   [Financial services](https://github.com/solutions/industry/financial-services)
+        *   [Manufacturing](https://github.com/solutions/industry/manufacturing)
+        *   [Government](https://github.com/solutions/industry/government)
+        *   [View all industries](https://github.com/solutions/industry)
+
+[View all solutions](https://github.com/solutions)
+
+*   
+Resources
+
+    *   
+EXPLORE BY TOPIC
+        *   [AI](https://github.com/resources/articles?topic=ai)
+        *   [Software Development](https://github.com/resources/articles?topic=software-development)
+        *   [DevOps](https://github.com/resources/articles?topic=devops)
+        *   [Security](https://github.com/resources/articles?topic=security)
+        *   [View all topics](https://github.com/resources/articles)
+
+    *   
+EXPLORE BY TYPE
+        *   [Customer stories](https://github.com/customer-stories)
+        *   [Events & webinars](https://github.com/resources/events)
+        *   [Ebooks & reports](https://github.com/resources/whitepapers)
+        *   [Business insights](https://github.com/solutions/executive-insights)
+        *   [GitHub Skills](https://skills.github.com/)
+
+    *   
+SUPPORT & SERVICES
+        *   [Documentation](https://docs.github.com/)
+        *   [Customer support](https://support.github.com/)
+        *   [Community forum](https://github.com/orgs/community/discussions)
+        *   [Trust center](https://github.com/trust-center)
+        *   [Partners](https://github.com/partners)
+
+*   
+Open Source
+
+    *   
+COMMUNITY
+        *   [GitHub Sponsors Fund open source developers](https://github.com/sponsors)
+
+    *   
+PROGRAMS
+        *   [Security Lab](https://securitylab.github.com/)
+        *   [Maintainer Community](https://maintainers.github.com/)
+        *   [Accelerator](https://github.com/accelerator)
+        *   [Archive Program](https://archiveprogram.github.com/)
+
+    *   
+REPOSITORIES
+        *   [Topics](https://github.com/topics)
+        *   [Trending](https://github.com/trending)
+        *   [Collections](https://github.com/collections)
+
+*   
+Enterprise
+
+    *   
+ENTERPRISE SOLUTIONS
+        *   [Enterprise platform AI-powered developer platform](https://github.com/enterprise)
+
+    *   
+AVAILABLE ADD-ONS
+        *   [GitHub Advanced Security Enterprise-grade security features](https://github.com/security/advanced-security)
+        *   [Copilot for Business Enterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+        *   [Premium Support Enterprise-grade 24/7 support](https://github.com/premium-support)
+
+*   [Pricing](https://github.com/pricing)
+
+Search or jump to...
+
+Search code, repositories, users, issues, pull requests...
+==========================================================
+
+ Search  
+
+Clear
+
+[Search syntax tips](https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax)
+
+Provide feedback
+================
+
+We read every piece of feedback, and take your input very seriously.
+
+- [x] Include my email address so I can be contacted 
+
+ Cancel  Submit feedback 
+
+Saved searches
+==============
+
+Use saved searches to filter your results more quickly
+------------------------------------------------------
+
+Name 
+
+Query 
+
+To see all available qualifiers, see our [documentation](https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax).
+
+ Cancel  Create saved search 
+
+[Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fy-a-v-a%2Fcodex-executor)
+
+[Sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=y-a-v-a%2Fcodex-executor)
+
+Appearance settings
+
+Resetting focus
+
+You signed in with another tab or window. [Reload](https://github.com/y-a-v-a/codex-executor) to refresh your session.You signed out in another tab or window. [Reload](https://github.com/y-a-v-a/codex-executor) to refresh your session.You switched accounts on another tab or window. [Reload](https://github.com/y-a-v-a/codex-executor) to refresh your session.Dismiss alert
+
+{{ message }}
+
+[y-a-v-a](https://github.com/y-a-v-a)/**[codex-executor](https://github.com/y-a-v-a/codex-executor)**Public
+
+*   [Notifications](https://github.com/login?return_to=%2Fy-a-v-a%2Fcodex-executor)You must be signed in to change notification settings
+*   [Fork 0](https://github.com/login?return_to=%2Fy-a-v-a%2Fcodex-executor)
+*   [Star 0](https://github.com/login?return_to=%2Fy-a-v-a%2Fcodex-executor) 
+
+Claude Code agent for delegating implementation to OpenAI Codex CLI
+
+### License
+
+[MIT license](https://github.com/y-a-v-a/codex-executor/blob/main/LICENSE)
+
+[0 stars](https://github.com/y-a-v-a/codex-executor/stargazers)[0 forks](https://github.com/y-a-v-a/codex-executor/forks)[Branches](https://github.com/y-a-v-a/codex-executor/branches)[Tags](https://github.com/y-a-v-a/codex-executor/tags)[Activity](https://github.com/y-a-v-a/codex-executor/activity)
+
+[Star](https://github.com/login?return_to=%2Fy-a-v-a%2Fcodex-executor)
+
+[Notifications](https://github.com/login?return_to=%2Fy-a-v-a%2Fcodex-executor)You must be signed in to change notification settings
+
+*   [Code](https://github.com/y-a-v-a/codex-executor)
+*   [Issues 0](https://github.com/y-a-v-a/codex-executor/issues)
+*   [Pull requests 0](https://github.com/y-a-v-a/codex-executor/pulls)
+*   [Actions](https://github.com/y-a-v-a/codex-executor/actions)
+*   [Projects 0](https://github.com/y-a-v-a/codex-executor/projects)
+*   [Security 0](https://github.com/y-a-v-a/codex-executor/security)
+*   [Insights](https://github.com/y-a-v-a/codex-executor/pulse)
+
+Additional navigation options
+
+*   [Code](https://github.com/y-a-v-a/codex-executor)
+*   [Issues](https://github.com/y-a-v-a/codex-executor/issues)
+*   [Pull requests](https://github.com/y-a-v-a/codex-executor/pulls)
+*   [Actions](https://github.com/y-a-v-a/codex-executor/actions)
+*   [Projects](https://github.com/y-a-v-a/codex-executor/projects)
+*   [Security](https://github.com/y-a-v-a/codex-executor/security)
+*   [Insights](https://github.com/y-a-v-a/codex-executor/pulse)
+
+y-a-v-a/codex-executor
+======================
+
+main
+
+[**2**Branches](https://github.com/y-a-v-a/codex-executor/branches)[**0**Tags](https://github.com/y-a-v-a/codex-executor/tags)
+
+[](https://github.com/y-a-v-a/codex-executor/branches)[](https://github.com/y-a-v-a/codex-executor/tags)
+
+Go to file
+
+Code
+
+Open more actions menu
+
+Folders and files
+-----------------
+
+| Name | Name | Last commit message | Last commit date |
+| --- | --- | --- | --- |
+| Latest commit ------------- [![Image 1: y-a-v-a](https://avatars.githubusercontent.com/u/375507?v=4&size=40)](https://github.com/y-a-v-a)[y-a-v-a](https://github.com/y-a-v-a/codex-executor/commits?author=y-a-v-a) [paths cleanup](https://github.com/y-a-v-a/codex-executor/commit/24f506b74f11e904dcc6e104f9af5d69b258315d) Jan 27, 2026 [24f506b](https://github.com/y-a-v-a/codex-executor/commit/24f506b74f11e904dcc6e104f9af5d69b258315d)·Jan 27, 2026 History ------- [8 Commits](https://github.com/y-a-v-a/codex-executor/commits/main/) Open commit details [](https://github.com/y-a-v-a/codex-executor/commits/main/)8 Commits |
+| [scripts](https://github.com/y-a-v-a/codex-executor/tree/main/scripts "scripts") | [scripts](https://github.com/y-a-v-a/codex-executor/tree/main/scripts "scripts") | [fix potential vulnerability](https://github.com/y-a-v-a/codex-executor/commit/45f2b95574d37367b345226bc11fe42eca405ee3 "fix potential vulnerability") | Jan 16, 2026 |
+| [.gitignore](https://github.com/y-a-v-a/codex-executor/blob/main/.gitignore ".gitignore") | [.gitignore](https://github.com/y-a-v-a/codex-executor/blob/main/.gitignore ".gitignore") | [move files around](https://github.com/y-a-v-a/codex-executor/commit/433f7a61c576d93320fe90cc2c2852ce58d9df20 "move files around") | Jan 23, 2026 |
+| [CONTRIBUTING.md](https://github.com/y-a-v-a/codex-executor/blob/main/CONTRIBUTING.md "CONTRIBUTING.md") | [CONTRIBUTING.md](https://github.com/y-a-v-a/codex-executor/blob/main/CONTRIBUTING.md "CONTRIBUTING.md") | [paths cleanup](https://github.com/y-a-v-a/codex-executor/commit/24f506b74f11e904dcc6e104f9af5d69b258315d "paths cleanup") | Jan 27, 2026 |
+| [LICENSE](https://github.com/y-a-v-a/codex-executor/blob/main/LICENSE "LICENSE") | [LICENSE](https://github.com/y-a-v-a/codex-executor/blob/main/LICENSE "LICENSE") | [adds license](https://github.com/y-a-v-a/codex-executor/commit/823de3205edd6a1d28fdfef28d903163c225f7ea "adds license") | Jan 16, 2026 |
+| [QUICKREF.md](https://github.com/y-a-v-a/codex-executor/blob/main/QUICKREF.md "QUICKREF.md") | [QUICKREF.md](https://github.com/y-a-v-a/codex-executor/blob/main/QUICKREF.md "QUICKREF.md") | [paths cleanup](https://github.com/y-a-v-a/codex-executor/commit/24f506b74f11e904dcc6e104f9af5d69b258315d "paths cleanup") | Jan 27, 2026 |
+| [README.md](https://github.com/y-a-v-a/codex-executor/blob/main/README.md "README.md") | [README.md](https://github.com/y-a-v-a/codex-executor/blob/main/README.md "README.md") | [fix typo readme](https://github.com/y-a-v-a/codex-executor/commit/7a164371ccb46796341e19e6c2010694e31b3ecc "fix typo readme") | Jan 27, 2026 |
+| [TESTING.md](https://github.com/y-a-v-a/codex-executor/blob/main/TESTING.md "TESTING.md") | [TESTING.md](https://github.com/y-a-v-a/codex-executor/blob/main/TESTING.md "TESTING.md") | [paths cleanup](https://github.com/y-a-v-a/codex-executor/commit/24f506b74f11e904dcc6e104f9af5d69b258315d "paths cleanup") | Jan 27, 2026 |
+| [codex-executor.md](https://github.com/y-a-v-a/codex-executor/blob/main/codex-executor.md "codex-executor.md") | [codex-executor.md](https://github.com/y-a-v-a/codex-executor/blob/main/codex-executor.md "codex-executor.md") | [paths cleanup](https://github.com/y-a-v-a/codex-executor/commit/24f506b74f11e904dcc6e104f9af5d69b258315d "paths cleanup") | Jan 27, 2026 |
+| [example-usage.md](https://github.com/y-a-v-a/codex-executor/blob/main/example-usage.md "example-usage.md") | [example-usage.md](https://github.com/y-a-v-a/codex-executor/blob/main/example-usage.md "example-usage.md") | [paths cleanup](https://github.com/y-a-v-a/codex-executor/commit/24f506b74f11e904dcc6e104f9af5d69b258315d "paths cleanup") | Jan 27, 2026 |
+| View all files |
+
+Repository files navigation
+---------------------------
+
+*   [README](https://github.com/y-a-v-a/codex-executor#)
+*   [Contributing](https://github.com/y-a-v-a/codex-executor#)
+*   [MIT license](https://github.com/y-a-v-a/codex-executor#)
+
+Claude Code Codex Agent
+=======================
+
+[](https://github.com/y-a-v-a/codex-executor#claude-code-codex-agent)
+
+A Claude Code agent that delegates coding tasks to OpenAI Codex CLI.
+
+Quick Start
+-----------
+
+[](https://github.com/y-a-v-a/codex-executor#quick-start)
+
+Install prerequisites: [Claude Code](https://code.claude.com/) and [Codex CLI](https://developers.openai.com/codex/cli)
+
+undefinedshell
+# clone repository
+git clone git@github.com:y-a-v-a/codex-executor.git
+
+# symlink directory from claude agents
+cd ~/.claude/agents
+ln -s ~/Projects/codex-executor
+undefined
+
+When you `ls -l` the output should be something like
+
+`codex-executor -> /Users/vincentb/Projects/codex-executor`
+
+Set permissions correctly in `~/.claude/settings.json` or on project level from the project root in `.claude/settings.local.json`
+
+undefinedjson
+{
+  "permissions": {
+    "allow": [
+      "Task(codex-executor)"
+    ]
+  }
+}
+undefined
+
+Now one can ask Claude Code to offload a task to the codex subagent:
+
+```
+"Use the codex-executor to create a REST API endpoint for user authentication"
+"Refactor this module to use async/await using the codex-executor agent"
+```
+
+The agent automatically delegates when appropriate, gathering context and executing Codex with the right flags.
+
+Key Files
+---------
+
+[](https://github.com/y-a-v-a/codex-executor#key-files)
+
+*   `./codex-executor.md` - Agent definition
+*   `./scripts/validate-codex-command.sh` - Command validation for safety
+
+Documentation
+-------------
+
+[](https://github.com/y-a-v-a/codex-executor#documentation)
+
+*   **[QUICKREF.md](https://github.com/y-a-v-a/codex-executor/blob/main/QUICKREF.md)** - Complete reference: CLI flags, configuration, hooks, troubleshooting
+*   **[example-usage.md](https://github.com/y-a-v-a/codex-executor/blob/main/example-usage.md)** - Usage patterns and workflow examples
+*   [Claude Code agent docs](https://code.claude.com/docs/en/sub-agents)
+*   [Codex CLI reference](https://developers.openai.com/codex/cli/reference)
+
+About
+-----
+
+Claude Code agent for delegating implementation to OpenAI Codex CLI
+
+### Resources
+
+[Readme](https://github.com/y-a-v-a/codex-executor#readme-ov-file)
+
+### License
+
+[MIT license](https://github.com/y-a-v-a/codex-executor#MIT-1-ov-file)
+
+### Contributing
+
+[Contributing](https://github.com/y-a-v-a/codex-executor#contributing-ov-file)
+
+### Uh oh!
+
+There was an error while loading. [Please reload this page](https://github.com/y-a-v-a/codex-executor).
+
+[Activity](https://github.com/y-a-v-a/codex-executor/activity)
+
+### Stars
+
+[**0** stars](https://github.com/y-a-v-a/codex-executor/stargazers)
+
+### Watchers
+
+[**0** watching](https://github.com/y-a-v-a/codex-executor/watchers)
+
+### Forks
+
+[**0** forks](https://github.com/y-a-v-a/codex-executor/forks)
+
+[Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fy-a-v-a%2Fcodex-executor&report=y-a-v-a+%28user%29)
+
+[Releases](https://github.com/y-a-v-a/codex-executor/releases)
+--------------------------------------------------------------
+
+No releases published
+
+[Packages 0](https://github.com/users/y-a-v-a/packages?repo_name=codex-executor)
+--------------------------------------------------------------------------------
+
+ No packages published 
+
+Languages
+---------
+
+*   [Shell 100.0%](https://github.com/y-a-v-a/codex-executor/search?l=shell)
+
+Footer
+------
+
+[](https://github.com/) © 2026 GitHub,Inc. 
+
+### Footer navigation
+
+*   [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+*   [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+*   [Security](https://github.com/security)
+*   [Status](https://www.githubstatus.com/)
+*   [Community](https://github.community/)
+*   [Docs](https://docs.github.com/)
+*   [Contact](https://support.github.com/?tags=dotcom-footer)
+*    Manage cookies 
+*    Do not share my personal information 
+
+ You can’t perform that action at this time.
